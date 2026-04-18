@@ -1,0 +1,67 @@
+[
+  {
+    "prompt": "create a skill from our project's Makefile, CI, and lefthook setup",
+    "should_trigger": true,
+    "reason": "Direct request to create an enforcer skill from existing files"
+  },
+  {
+    "prompt": "turn our DevOps tooling into a reusable skill for other projects",
+    "should_trigger": true,
+    "reason": "Packaging tooling as a portable skill"
+  },
+  {
+    "prompt": "I want a skill that enforces our GitOps stack conventions",
+    "should_trigger": true,
+    "reason": "Explicit mention of enforcer skill creation"
+  },
+  {
+    "prompt": "make a skill that can scaffold our CI/CD setup in new repos",
+    "should_trigger": true,
+    "reason": "Creating a scaffold skill from existing stack"
+  },
+  {
+    "prompt": "standardize our development tooling across all team projects",
+    "should_trigger": true,
+    "reason": "Tooling standardization via reusable skill"
+  },
+  {
+    "prompt": "package our Makefile and GitHub Actions as a skill that generates rules",
+    "should_trigger": true,
+    "reason": "Explicitly mentions skill creation with rule generation"
+  },
+  {
+    "prompt": "create an enforcer skill from this project",
+    "should_trigger": true,
+    "reason": "Direct use of 'enforcer skill' terminology"
+  },
+  {
+    "prompt": "learn from our project's configs and make a skill to replicate them",
+    "should_trigger": true,
+    "reason": "Reverse-engineering request for skill creation"
+  },
+  {
+    "prompt": "add a new make target for running tests",
+    "should_trigger": false,
+    "reason": "Direct stack modification — use an existing enforcer, not the creator"
+  },
+  {
+    "prompt": "fix the CI pipeline, it's failing on the lint step",
+    "should_trigger": false,
+    "reason": "Error repair — use an existing enforcer, not the creator"
+  },
+  {
+    "prompt": "create a skill that converts JSON to Pydantic models",
+    "should_trigger": false,
+    "reason": "Non-stack skill creation — use rag-skill-forge"
+  },
+  {
+    "prompt": "write a REST API endpoint for user authentication",
+    "should_trigger": false,
+    "reason": "Application code, not tooling"
+  },
+  {
+    "prompt": "set up Kubernetes deployments for our microservices",
+    "should_trigger": false,
+    "reason": "Infrastructure, not dev tooling stack"
+  }
+]

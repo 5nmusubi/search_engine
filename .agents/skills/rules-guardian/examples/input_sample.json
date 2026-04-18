@@ -1,0 +1,8 @@
+{
+	"_comment": "Example input for Rules Refactor. Replace with a realistic input that represents what users actually provide.",
+	"query": "TODO: a realistic request for rules-guardian",
+	"context": {
+		"project_path": "src/",
+		"file_type": "TODO: relevant file extension"
+	}
+}

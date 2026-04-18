@@ -1,0 +1,30 @@
+{
+	"_comment": "Questions your skill's references should be able to answer. Run audit_coverage.py to test whether search_refs.py finds relevant content for each query. Add new queries whenever a user asks something your references couldn't answer — this is how the skill learns what it needs to document.",
+	"queries": [
+		{
+			"query": "How do I consolidate multiple small rule files into a comprehensive one?",
+			"category": "core",
+			"expected_ref": "references/consolidation-guide.md"
+		},
+		{
+			"query": "What is the standard format for an agent rule file?",
+			"category": "core",
+			"expected_ref": "references/formatting-guide.md"
+		},
+		{
+			"query": "How do I run a coverage audit for the rules-guardian skill?",
+			"category": "operations",
+			"expected_ref": "references/operations-guide.md"
+		},
+		{
+			"query": "Where do project rules reside?",
+			"category": "onboarding",
+			"expected_ref": "references/consolidation-guide.md"
+		},
+		{
+			"query": "How do I ensure core workflows like TDD and GitOps are not lost?",
+			"category": "safety",
+			"expected_ref": "references/consolidation-guide.md"
+		}
+	]
+}

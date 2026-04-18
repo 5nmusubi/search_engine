@@ -1,0 +1,141 @@
+{
+  "version": "v37_llm_fallback",
+  "target": "v37_llm_fallback.py",
+  "mode": "full",
+  "timestamp": "20260329_003953",
+  "config": {
+    "queries": 6,
+    "corpus": "/root/workspaces/search_engine/test_data",
+    "chunks": 556,
+    "rerank": true,
+    "dense": true,
+    "translate": true,
+    "top_k": 5
+  },
+  "metrics": {
+    "hit@1": 0,
+    "hit@1_pct": 0.0,
+    "hit@3": 0,
+    "hit@3_pct": 0.0,
+    "hit@5": 0,
+    "hit@5_pct": 0.0,
+    "mrr@5": 0.0
+  },
+  "load_time_s": 4.27,
+  "latency": {
+    "min_ms": 27695.6,
+    "median_ms": 45029.9,
+    "p95_ms": 84932.1,
+    "max_ms": 84932.1,
+    "mean_ms": 49446.7,
+    "total_s": 296.7
+  },
+  "details": [
+    {
+      "idx": 1,
+      "query": "microservices strangler fig migration pattern",
+      "target": "ストラングラーフィグ",
+      "source_doc": "マイクロサービスアーキテクチャ設計",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": null,
+      "latency_ms": 84932.1,
+      "retrieval_ms": 46280.2,
+      "rerank_ms": 9999.7,
+      "pretok_injected": [
+        "マイクロサービス",
+        "マイグレーション",
+        "デザインパターン",
+        "設計パターン",
+        "Saga パターン"
+      ],
+      "translated": true
+    },
+    {
+      "idx": 2,
+      "query": "bounded context ubiquitous language DDD",
+      "target": "バウンデッドコンテキスト",
+      "source_doc": "マイクロサービスアーキテクチャ設計",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": null,
+      "latency_ms": 52859.5,
+      "retrieval_ms": 41936.3,
+      "rerank_ms": 10922.8,
+      "pretok_injected": [
+        "ユビキタス言語",
+        "バウンデッドコンテキスト"
+      ],
+      "translated": true
+    },
+    {
+      "idx": 3,
+      "query": "service mesh sidecar proxy mTLS",
+      "target": "サイドカープロキシ",
+      "source_doc": "マイクロサービスアーキテクチャ設計",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": null,
+      "latency_ms": 27695.6,
+      "retrieval_ms": 22006.2,
+      "rerank_ms": 5688.6,
+      "pretok_injected": [
+        "サービスメッシュ",
+        "サイドカー"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 4,
+      "query": "saga pattern compensation transaction",
+      "target": "補償トランザクション",
+      "source_doc": "マイクロサービスアーキテクチャ設計",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": null,
+      "latency_ms": 48057.6,
+      "retrieval_ms": 42368.0,
+      "rerank_ms": 5686.1,
+      "pretok_injected": [
+        "Saga パターン",
+        "サーガ",
+        "トランザクション"
+      ],
+      "translated": true
+    },
+    {
+      "idx": 5,
+      "query": "column-level lineage impact analysis",
+      "target": "静的テスト（構文・スキーマ）",
+      "source_doc": "データパイプライン品質管理",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": null,
+      "latency_ms": 42002.3,
+      "retrieval_ms": 33429.5,
+      "rerank_ms": 8570.5,
+      "pretok_injected": [
+        "静的解析",
+        "動的解析",
+        "リネージ"
+      ],
+      "translated": true
+    },
+    {
+      "idx": 6,
+      "query": "data freshness staleness monitoring alert",
+      "target": "スノーフレークスキーマ",
+      "source_doc": "データパイプライン品質管理",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": null,
+      "latency_ms": 41133.0,
+      "retrieval_ms": 31215.1,
+      "rerank_ms": 9917.6,
+      "pretok_injected": [
+        "鮮度"
+      ],
+      "translated": true
+    }
+  ]
+}

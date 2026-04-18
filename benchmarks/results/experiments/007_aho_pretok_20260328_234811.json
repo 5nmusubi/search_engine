@@ -1,0 +1,29 @@
+{
+  "experiment": "007_aho_pretok",
+  "timestamp": "20260328_234811",
+  "results": [
+    {
+      "name": "A: Current O(n\u00d7m) linear scan",
+      "median_total_ms": 18.0,
+      "median_pretok_ms": 10.367,
+      "sum_pretok_ms": 1151.3,
+      "hit@1": 58,
+      "hit@1_pct": 51.3,
+      "hit@5": 71,
+      "hit@5_pct": 62.8,
+      "mrr@5": 0.551
+    },
+    {
+      "name": "B: Aho-Corasick LeftmostLongest",
+      "median_total_ms": 8.0,
+      "median_pretok_ms": 0.025,
+      "sum_pretok_ms": 3.2,
+      "hit@1": 57,
+      "hit@1_pct": 50.4,
+      "hit@5": 71,
+      "hit@5_pct": 62.8,
+      "mrr@5": 0.5444
+    }
+  ],
+  "mismatches": 31
+}

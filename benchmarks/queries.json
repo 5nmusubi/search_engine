@@ -1,0 +1,797 @@
+{
+  "version": "1.0",
+  "corpus_dir": "corpus-crosslang",
+  "queries": [
+    {
+      "query": "サーキットブレーカーのハーフオープン状態",
+      "target_substring": "Half-Open State",
+      "source_doc": "circuit-breaker-resilience-patterns",
+      "direction": "JA→EN",
+      "difficulty": "medium"
+    },
+    {
+      "query": "べき等性キーによる安全なリトライ",
+      "target_substring": "Idempotency Key",
+      "source_doc": "circuit-breaker-resilience-patterns",
+      "direction": "JA→EN",
+      "difficulty": "hard"
+    },
+    {
+      "query": "デッドレターキューの監視戦略",
+      "target_substring": "DLQ Processing Strategy",
+      "source_doc": "circuit-breaker-resilience-patterns",
+      "direction": "JA→EN",
+      "difficulty": "medium"
+    },
+    {
+      "query": "バルクヘッドパターンのスレッドプール分離",
+      "target_substring": "Bulkhead Pattern",
+      "source_doc": "circuit-breaker-resilience-patterns",
+      "direction": "JA→EN",
+      "difficulty": "medium"
+    },
+    {
+      "query": "指数バックオフとジッターの計算式",
+      "target_substring": "Decorrelated jitter",
+      "source_doc": "circuit-breaker-resilience-patterns",
+      "direction": "JA→EN",
+      "difficulty": "hard"
+    },
+    {
+      "query": "グレースフルシャットダウンのタイムアウト階層",
+      "target_substring": "Timeout Hierarchy",
+      "source_doc": "circuit-breaker-resilience-patterns",
+      "direction": "JA→EN",
+      "difficulty": "medium"
+    },
+    {
+      "query": "レート制限のトークンバケットアルゴリズム",
+      "target_substring": "Token Bucket",
+      "source_doc": "circuit-breaker-resilience-patterns",
+      "direction": "JA→EN",
+      "difficulty": "medium"
+    },
+    {
+      "query": "Kubernetesのトポロジー分散制約",
+      "target_substring": "Topology Spread",
+      "source_doc": "kubernetes-deployment-strategies",
+      "direction": "JA→EN",
+      "difficulty": "hard"
+    },
+    {
+      "query": "PDB（Pod Disruption Budget）の設定",
+      "target_substring": "PodDisruptionBudget",
+      "source_doc": "kubernetes-deployment-strategies",
+      "direction": "JA→EN",
+      "difficulty": "medium"
+    },
+    {
+      "query": "PSS（Pod Security Standards）の制限レベル",
+      "target_substring": "Pod Security Standards",
+      "source_doc": "kubernetes-deployment-strategies",
+      "direction": "JA→EN",
+      "difficulty": "hard"
+    },
+    {
+      "query": "HPA（Horizontal Pod Autoscaler）の振動防止",
+      "target_substring": "stabilizationWindow",
+      "source_doc": "kubernetes-deployment-strategies",
+      "direction": "JA→EN",
+      "difficulty": "medium"
+    },
+    {
+      "query": "Istioを使ったカナリアデプロイの重み設定",
+      "target_substring": "VirtualService",
+      "source_doc": "kubernetes-deployment-strategies",
+      "direction": "JA→EN",
+      "difficulty": "medium"
+    },
+    {
+      "query": "NetworkPolicyによるPod間通信制限",
+      "target_substring": "NetworkPolicy",
+      "source_doc": "kubernetes-deployment-strategies",
+      "direction": "JA→EN",
+      "difficulty": "medium"
+    },
+    {
+      "query": "External Secrets OperatorでのVault連携",
+      "target_substring": "ExternalSecret",
+      "source_doc": "kubernetes-deployment-strategies",
+      "direction": "JA→EN",
+      "difficulty": "hard"
+    },
+    {
+      "query": "A2A プロトコルについて",
+      "target_substring": "A2A",
+      "source_doc": "agentic-ai-orchestration-patterns",
+      "direction": "JA→EN",
+      "difficulty": "hard"
+    },
+    {
+      "query": "MCPサーバーのツール一覧取得",
+      "target_substring": "tools/list",
+      "source_doc": "agentic-ai-orchestration-patterns",
+      "direction": "JA→EN",
+      "difficulty": "medium"
+    },
+    {
+      "query": "マルチエージェントのディベートパターン",
+      "target_substring": "Multi-Agent Debate",
+      "source_doc": "agentic-ai-orchestration-patterns",
+      "direction": "JA→EN",
+      "difficulty": "medium"
+    },
+    {
+      "query": "エージェントのサマリーメモリ圧縮",
+      "target_substring": "Summary Memory",
+      "source_doc": "agentic-ai-orchestration-patterns",
+      "direction": "JA→EN",
+      "difficulty": "hard"
+    },
+    {
+      "query": "HITL（Human-in-the-Loop）のエスカレーション条件",
+      "target_substring": "HITL",
+      "source_doc": "agentic-ai-orchestration-patterns",
+      "direction": "JA→EN",
+      "difficulty": "medium"
+    },
+    {
+      "query": "Cohen's Kappaによるエージェント評価",
+      "target_substring": "Cohen's Kappa",
+      "source_doc": "agentic-ai-orchestration-patterns",
+      "direction": "JA→EN",
+      "difficulty": "hard"
+    },
+    {
+      "query": "カラムレベルリネージの影響分析",
+      "target_substring": "Column-Level Lineage",
+      "source_doc": "data-governance-lineage-framework",
+      "direction": "JA→EN",
+      "difficulty": "medium"
+    },
+    {
+      "query": "KSテスト（コルモゴロフ-スミルノフ）でデータ品質検証",
+      "target_substring": "KS Test",
+      "source_doc": "data-governance-lineage-framework",
+      "direction": "JA→EN",
+      "difficulty": "hard"
+    },
+    {
+      "query": "dbtのシンギュラーテスト（カスタムSQL）",
+      "target_substring": "Singular Tests",
+      "source_doc": "data-governance-lineage-framework",
+      "direction": "JA→EN",
+      "difficulty": "medium"
+    },
+    {
+      "query": "データ鮮度モニタリングのアラート閾値",
+      "target_substring": "Data Freshness",
+      "source_doc": "data-governance-lineage-framework",
+      "direction": "JA→EN",
+      "difficulty": "medium"
+    },
+    {
+      "query": "スキーマドリフト検出の自動化",
+      "target_substring": "Schema Drift",
+      "source_doc": "data-governance-lineage-framework",
+      "direction": "JA→EN",
+      "difficulty": "medium"
+    },
+    {
+      "query": "インクリメンタルマージ（Upsert）戦略",
+      "target_substring": "incremental_strategy",
+      "source_doc": "data-governance-lineage-framework",
+      "direction": "JA→EN",
+      "difficulty": "medium"
+    },
+    {
+      "query": "Terraformのドリフト検出自動化",
+      "target_substring": "drift-detection",
+      "source_doc": "terraform-iac-best-practices",
+      "direction": "JA→EN",
+      "difficulty": "medium"
+    },
+    {
+      "query": "GKE Autopilotのリソース設定",
+      "target_substring": "google_container_cluster",
+      "source_doc": "terraform-iac-best-practices",
+      "direction": "JA→EN",
+      "difficulty": "medium"
+    },
+    {
+      "query": "AKSクラスタのCalicoネットワークポリシー",
+      "target_substring": "azurerm_kubernetes_cluster",
+      "source_doc": "terraform-iac-best-practices",
+      "direction": "JA→EN",
+      "difficulty": "medium"
+    },
+    {
+      "query": "テイルベースサンプリングのメモリ問題",
+      "target_substring": "Tail-Based Sampling",
+      "source_doc": "observability-distributed-tracing",
+      "direction": "JA→EN",
+      "difficulty": "hard"
+    },
+    {
+      "query": "OpenTelemetryバゲージでテナントID伝搬",
+      "target_substring": "Baggage Propagation",
+      "source_doc": "observability-distributed-tracing",
+      "direction": "JA→EN",
+      "difficulty": "hard"
+    },
+    {
+      "query": "コレクターのmemory_limiter設定",
+      "target_substring": "memory_limiter",
+      "source_doc": "observability-distributed-tracing",
+      "direction": "JA→EN",
+      "difficulty": "medium"
+    },
+    {
+      "query": "エラーバジェットのバーンレート計算",
+      "target_substring": "Burn Rate",
+      "source_doc": "observability-distributed-tracing",
+      "direction": "JA→EN",
+      "difficulty": "hard"
+    },
+    {
+      "query": "照応解決（Anaphora Resolution）の実装",
+      "target_substring": "Anaphora Resolution",
+      "source_doc": "conversational-ai-dialog-systems",
+      "direction": "JA→EN",
+      "difficulty": "hard"
+    },
+    {
+      "query": "スロットフィリングのマルチターン対話",
+      "target_substring": "Multi-Turn Slot Filling",
+      "source_doc": "conversational-ai-dialog-systems",
+      "direction": "JA→EN",
+      "difficulty": "medium"
+    },
+    {
+      "query": "CQRS とイベントソーシングの組み合わせ",
+      "target_substring": "CQRS",
+      "source_doc": "event-driven-microservices",
+      "direction": "JA→EN",
+      "difficulty": "medium"
+    },
+    {
+      "query": "Sagaパターンの補償トランザクション",
+      "target_substring": "Compensating transactions",
+      "source_doc": "event-driven-microservices",
+      "direction": "JA→EN",
+      "difficulty": "medium"
+    },
+    {
+      "query": "CDC（Change Data Capture）のDebezium設定",
+      "target_substring": "Change Data Capture",
+      "source_doc": "event-driven-microservices",
+      "direction": "JA→EN",
+      "difficulty": "medium"
+    },
+    {
+      "query": "gRPCのL7ロードバランシング問題",
+      "target_substring": "L7 proxy",
+      "source_doc": "grpc-api-design",
+      "direction": "JA→EN",
+      "difficulty": "hard"
+    },
+    {
+      "query": "SPIFFEワークロードID とSVID証明書",
+      "target_substring": "SPIFFE",
+      "source_doc": "zero-trust-security-architecture",
+      "direction": "JA→EN",
+      "difficulty": "hard"
+    },
+    {
+      "query": "Cilium L7ポリシーのHTTPメソッド制限",
+      "target_substring": "CiliumNetworkPolicy",
+      "source_doc": "zero-trust-security-architecture",
+      "direction": "JA→EN",
+      "difficulty": "medium"
+    },
+    {
+      "query": "Step Functionsのリトライ設定とバックオフ",
+      "target_substring": "BackoffRate",
+      "source_doc": "aws-serverless-patterns",
+      "direction": "JA→EN",
+      "difficulty": "medium"
+    },
+    {
+      "query": "DynamoDBシングルテーブルデザイン",
+      "target_substring": "Single Table Design",
+      "source_doc": "aws-serverless-patterns",
+      "direction": "JA→EN",
+      "difficulty": "medium"
+    },
+    {
+      "query": "microservices strangler fig migration pattern",
+      "target_substring": "ストラングラーフィグ",
+      "source_doc": "マイクロサービスアーキテクチャ設計",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "bounded context ubiquitous language DDD",
+      "target_substring": "バウンデッドコンテキスト",
+      "source_doc": "マイクロサービスアーキテクチャ設計",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "service mesh sidecar proxy mTLS",
+      "target_substring": "サイドカープロキシ",
+      "source_doc": "マイクロサービスアーキテクチャ設計",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "saga pattern compensation transaction",
+      "target_substring": "補償トランザクション",
+      "source_doc": "マイクロサービスアーキテクチャ設計",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "golden signals latency traffic errors saturation",
+      "target_substring": "ゴールデンシグナル",
+      "source_doc": "マイクロサービスアーキテクチャ設計",
+      "direction": "EN→JA",
+      "difficulty": "hard"
+    },
+    {
+      "query": "A2A agent card skill discovery",
+      "target_substring": "エージェントカード",
+      "source_doc": "エージェントAIワークフロー設計",
+      "direction": "EN→JA",
+      "difficulty": "hard"
+    },
+    {
+      "query": "MCP tool invocation retry backoff",
+      "target_substring": "MCPサーバー",
+      "source_doc": "エージェントAIワークフロー設計",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "multi-agent debate critic judge refinement",
+      "target_substring": "ディベートパターン",
+      "source_doc": "エージェントAIワークフロー設計",
+      "direction": "EN→JA",
+      "difficulty": "hard"
+    },
+    {
+      "query": "episodic memory context window compression",
+      "target_substring": "エピソード記憶",
+      "source_doc": "エージェントAIワークフロー設計",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "prompt injection defense sanitization",
+      "target_substring": "プロンプトインジェクション",
+      "source_doc": "エージェントAIワークフロー設計",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "intent classification NLU slot filling",
+      "target_substring": "インテント分類",
+      "source_doc": "会話型AIアーキテクチャ",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "anaphora resolution dialog state tracking",
+      "target_substring": "照応解決",
+      "source_doc": "会話型AIアーキテクチャ",
+      "direction": "EN→JA",
+      "difficulty": "hard"
+    },
+    {
+      "query": "fallback response graceful degradation dialog",
+      "target_substring": "フォールバック応答",
+      "source_doc": "会話型AIアーキテクチャ",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "dbt singular test custom SQL assertion",
+      "target_substring": "シンギュラーテスト",
+      "source_doc": "データパイプライン品質管理",
+      "direction": "EN→JA",
+      "difficulty": "hard"
+    },
+    {
+      "query": "KS test Kolmogorov-Smirnov data quality",
+      "target_substring": "KSテスト",
+      "source_doc": "データパイプライン品質管理",
+      "direction": "EN→JA",
+      "difficulty": "hard"
+    },
+    {
+      "query": "column-level lineage impact analysis",
+      "target_substring": "カラムレベルリネージ",
+      "source_doc": "データパイプライン品質管理",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "data freshness staleness monitoring alert",
+      "target_substring": "鮮度",
+      "source_doc": "データパイプライン品質管理",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "schema drift detection column type change",
+      "target_substring": "スキーマドリフト",
+      "source_doc": "データパイプライン品質管理",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "star schema fact dimension surrogate key",
+      "target_substring": "サロゲートキー",
+      "source_doc": "データパイプライン品質管理",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "GKE Autopilot pod-level billing",
+      "target_substring": "Autopilotモード",
+      "source_doc": "クラウドネイティブインフラストラクチャ",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "Cloud Spanner RPO RTO multi-region",
+      "target_substring": "RPO",
+      "source_doc": "クラウドネイティブインフラストラクチャ",
+      "direction": "EN→JA",
+      "difficulty": "hard"
+    },
+    {
+      "query": "S3 storage classes Glacier Deep Archive",
+      "target_substring": "ストレージクラス",
+      "source_doc": "クラウドネイティブインフラストラクチャ",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "VPC subnet design availability zone",
+      "target_substring": "サブネット設計",
+      "source_doc": "クラウドネイティブインフラストラクチャ",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "KEDA autoscaling Kafka consumer lag",
+      "target_substring": "KEDA",
+      "source_doc": "クラウドネイティブインフラストラクチャ",
+      "direction": "EN→JA",
+      "difficulty": "hard"
+    },
+    {
+      "query": "GitOps ArgoCD self-heal sync policy",
+      "target_substring": "ArgoCD",
+      "source_doc": "CI-CDパイプライン自動化",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "SAST DAST static dynamic security testing",
+      "target_substring": "SAST",
+      "source_doc": "CI-CDパイプライン自動化",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "chaos engineering fault injection tc netem",
+      "target_substring": "カオスエンジニアリング",
+      "source_doc": "CI-CDパイプライン自動化",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "approval gate manual review production deploy",
+      "target_substring": "承認ゲート",
+      "source_doc": "CI-CDパイプライン自動化",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "tail-based sampling memory consumption",
+      "target_substring": "テイルベースサンプリング",
+      "source_doc": "分散トレーシングとオブザーバビリティ",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "baggage propagation tenant ID context",
+      "target_substring": "バゲージ伝搬",
+      "source_doc": "分散トレーシングとオブザーバビリティ",
+      "direction": "EN→JA",
+      "difficulty": "hard"
+    },
+    {
+      "query": "SLI SLO error budget burn rate calculation",
+      "target_substring": "エラーバジェット",
+      "source_doc": "分散トレーシングとオブザーバビリティ",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "resource detection cloud provider metadata",
+      "target_substring": "リソース検出",
+      "source_doc": "分散トレーシングとオブザーバビリティ",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "tumbling window fixed-length aggregation",
+      "target_substring": "タンブリングウィンドウ",
+      "source_doc": "ストリーム処理アーキテクチャ",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "hopping window sliding overlap moving average",
+      "target_substring": "ホッピングウィンドウ",
+      "source_doc": "ストリーム処理アーキテクチャ",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "session window activity gap dynamic",
+      "target_substring": "セッションウィンドウ",
+      "source_doc": "ストリーム処理アーキテクチャ",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "idempotent producer sequence number dedup",
+      "target_substring": "冪等プロデューサー",
+      "source_doc": "ストリーム処理アーキテクチャ",
+      "direction": "EN→JA",
+      "difficulty": "hard"
+    },
+    {
+      "query": "exactly-once transactional producer fencing",
+      "target_substring": "トランザクション的プロデューサー",
+      "source_doc": "ストリーム処理アーキテクチャ",
+      "direction": "EN→JA",
+      "difficulty": "hard"
+    },
+    {
+      "query": "credit-based flow control backpressure Flink",
+      "target_substring": "クレジットベースフロー制御",
+      "source_doc": "ストリーム処理アーキテクチャ",
+      "direction": "EN→JA",
+      "difficulty": "hard"
+    },
+    {
+      "query": "watermark late data allowed lateness",
+      "target_substring": "ウォーターマーク",
+      "source_doc": "ストリーム処理アーキテクチャ",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "zero trust mTLS SPIFFE SVID certificate",
+      "target_substring": "SPIFFE アイデンティティ",
+      "source_doc": "セキュリティアーキテクチャ設計",
+      "direction": "EN→JA",
+      "difficulty": "hard"
+    },
+    {
+      "query": "JWT verification JWKS public key rotation",
+      "target_substring": "JWT",
+      "source_doc": "セキュリティアーキテクチャ設計",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "WAF SQL injection XSS CSRF protection",
+      "target_substring": "WAF",
+      "source_doc": "セキュリティアーキテクチャ設計",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "cert-manager automatic certificate renewal",
+      "target_substring": "自動証明書発行",
+      "source_doc": "セキュリティアーキテクチャ設計",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "headless service StatefulSet stable DNS hostname",
+      "target_substring": "ヘッドレスサービス",
+      "source_doc": "セキュリティアーキテクチャ設計",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "Cilium L7 HTTP method path access control",
+      "target_substring": "L7ポリシー",
+      "source_doc": "セキュリティアーキテクチャ設計",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "Flagger canary analysis metrics promotion",
+      "target_substring": "カナリアデプロイ",
+      "source_doc": "コンテナオーケストレーション戦略",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "Helm drift detection Flux auto-remediation",
+      "target_substring": "ドリフト検出",
+      "source_doc": "コンテナオーケストレーション戦略",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "NodeLocalDNSCache CoreDNS latency reduction",
+      "target_substring": "NodeLocalDNSCache",
+      "source_doc": "コンテナオーケストレーション戦略",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "topology spread constraints zone distribution",
+      "target_substring": "トポロジー分散制約",
+      "source_doc": "コンテナオーケストレーション戦略",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "exponential backoff decorrelated jitter retry",
+      "target_substring": "指数バックオフ",
+      "source_doc": "リトライハンドラー",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "dead letter queue DLQ failed message processing",
+      "target_substring": "デッドレターキュー",
+      "source_doc": "リトライハンドラー",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "idempotency key duplicate execution prevention",
+      "target_substring": "べき等性キー",
+      "source_doc": "リトライハンドラー",
+      "direction": "EN→JA",
+      "difficulty": "hard"
+    },
+    {
+      "query": "graceful degradation fallback cache default",
+      "target_substring": "グレースフルデグラデーション",
+      "source_doc": "リトライハンドラー",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "load balancer consistent hashing least connections",
+      "target_substring": "一致ハッシュ",
+      "source_doc": "ロードバランサー",
+      "direction": "EN→JA",
+      "difficulty": "hard"
+    },
+    {
+      "query": "round robin weighted backend health check",
+      "target_substring": "ラウンドロビン",
+      "source_doc": "ロードバランサー",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "JWT RBAC role-based access control middleware",
+      "target_substring": "RBACポリシー",
+      "source_doc": "認証ミドルウェア",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "rate limiting token bucket algorithm",
+      "target_substring": "トークンバケット",
+      "source_doc": "認証ミドルウェア",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "Istio VirtualService canary traffic splitting",
+      "target_substring": "カナリアデプロイメント",
+      "source_doc": "k8s-サービスメッシュ",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "circuit breaker outlier detection ejection",
+      "target_substring": "サーキットブレーカー",
+      "source_doc": "k8s-サービスメッシュ",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "fault injection chaos testing delay abort",
+      "target_substring": "フォールトインジェクション",
+      "source_doc": "k8s-サービスメッシュ",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "mTLS strict peer authentication mesh",
+      "target_substring": "mTLS",
+      "source_doc": "k8s-サービスメッシュ",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "GKE Cloud Run Spanner multi-region",
+      "target_substring": "Cloud Spanner",
+      "source_doc": "クラウド設定",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "SLO error budget burn rate alert threshold",
+      "target_substring": "エラーバジェット",
+      "source_doc": "クラウド設定",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "liveness readiness startup probe Kubernetes",
+      "target_substring": "ヘルスチェック",
+      "source_doc": "ヘルスチェックサービス",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "graceful shutdown traffic drain pod",
+      "target_substring": "グレースフルシャットダウン",
+      "source_doc": "ヘルスチェックサービス",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "Prometheus metrics counter gauge histogram export",
+      "target_substring": "メトリクスコレクター",
+      "source_doc": "ヘルスチェックサービス",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "Raft consensus leader election quorum",
+      "target_substring": "Raft",
+      "source_doc": "consensus_raft",
+      "direction": "EN→JA",
+      "difficulty": "easy"
+    },
+    {
+      "query": "agent orchestrator worker task decomposition",
+      "target_substring": "オーケストレーター",
+      "source_doc": "エージェント処理",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "episodic memory summary compression context",
+      "target_substring": "エピソード記憶",
+      "source_doc": "エージェント処理",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    },
+    {
+      "query": "guardrails prompt injection detection safety",
+      "target_substring": "ガードレール",
+      "source_doc": "エージェント処理",
+      "direction": "EN→JA",
+      "difficulty": "medium"
+    }
+  ]
+}

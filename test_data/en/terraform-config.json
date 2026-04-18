@@ -1,0 +1,97 @@
+{
+  "_comment": "Terraform variable definitions for multi-cloud infrastructure",
+  "variable": {
+    "project_config": {
+      "description": "Core project configuration for cloud infrastructure",
+      "type": "object",
+      "default": {
+        "project_name": "platform-production",
+        "environment": "production",
+        "region": "us-east-1",
+        "tags": {
+          "ManagedBy": "terraform",
+          "Team": "platform-engineering",
+          "CostCenter": "engineering-infra"
+        }
+      }
+    },
+    "vpc_config": {
+      "description": "VPC and networking configuration",
+      "type": "object",
+      "default": {
+        "cidr_block": "10.0.0.0/16",
+        "availability_zones": ["us-east-1a", "us-east-1b", "us-east-1c"],
+        "public_subnets": ["10.0.1.0/24", "10.0.2.0/24", "10.0.3.0/24"],
+        "private_subnets": ["10.0.11.0/24", "10.0.12.0/24", "10.0.13.0/24"],
+        "database_subnets": ["10.0.21.0/24", "10.0.22.0/24", "10.0.23.0/24"],
+        "enable_nat_gateway": true,
+        "single_nat_gateway": false,
+        "enable_dns_hostnames": true,
+        "enable_flow_logs": true
+      }
+    },
+    "eks_config": {
+      "description": "EKS cluster configuration",
+      "type": "object",
+      "default": {
+        "cluster_version": "1.29",
+        "node_groups": {
+          "general": {
+            "instance_types": ["m6i.xlarge"],
+            "min_size": 2,
+            "max_size": 10,
+            "desired_size": 3,
+            "disk_size": 100,
+            "labels": {
+              "workload-type": "general"
+            }
+          },
+          "compute": {
+            "instance_types": ["c6i.2xlarge"],
+            "min_size": 0,
+            "max_size": 8,
+            "desired_size": 2,
+            "disk_size": 200,
+            "labels": {
+              "workload-type": "compute-intensive"
+            }
+          }
+        },
+        "cluster_addons": {
+          "coredns": true,
+          "kube_proxy": true,
+          "vpc_cni": true,
+          "ebs_csi_driver": true
+        }
+      }
+    },
+    "rds_config": {
+      "description": "RDS PostgreSQL configuration",
+      "type": "object",
+      "default": {
+        "engine": "postgres",
+        "engine_version": "16.1",
+        "instance_class": "db.r6g.xlarge",
+        "allocated_storage": 100,
+        "max_allocated_storage": 500,
+        "multi_az": true,
+        "backup_retention_period": 30,
+        "deletion_protection": true,
+        "performance_insights_enabled": true,
+        "monitoring_interval": 60,
+        "auto_minor_version_upgrade": true
+      }
+    },
+    "monitoring_config": {
+      "description": "Monitoring and observability configuration",
+      "type": "object",
+      "default": {
+        "enable_cloudwatch": true,
+        "log_retention_days": 90,
+        "alarm_sns_topic": "platform-alerts",
+        "dashboard_name": "production-overview",
+        "metrics_namespace": "Platform/Production"
+      }
+    }
+  }
+}

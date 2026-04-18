@@ -1,0 +1,36 @@
+# ── Cache / Build ──
+.cache/
+__pycache__/
+*.pyc
+*.pyo
+
+# ── Models (large, re-downloadable) ──
+*.gguf
+*.onnx
+*.bin
+*.safetensors
+
+# ── Index pickles ──
+*.pkl
+
+# ── OS ──
+.DS_Store
+Thumbs.db
+
+# ── IDE ──
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── Python environments (shouldn't exist, uv handles deps inline) ──
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# ── Gemini agent state ──
+.gemini/
+.memory/

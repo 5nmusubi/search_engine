@@ -1,0 +1,46 @@
+{
+  "experiment": "006_bm25f_plus",
+  "timestamp": "20260328_234735",
+  "results": [
+    {
+      "name": "A: Current (token-rep k1=0.8, b=0.3)",
+      "median_ms": 31.0,
+      "p95_ms": 92.0,
+      "hit@1": 58,
+      "hit@1_pct": 51.3,
+      "hit@5": 71,
+      "hit@5_pct": 62.8,
+      "mrr@5": 0.551
+    },
+    {
+      "name": "B: BM25F+Plus (k1=1.2, \u03b4=1.0, standard b)",
+      "median_ms": 24.0,
+      "p95_ms": 41.0,
+      "hit@1": 59,
+      "hit@1_pct": 52.2,
+      "hit@5": 71,
+      "hit@5_pct": 62.8,
+      "mrr@5": 0.5577
+    },
+    {
+      "name": "C: BM25F+Plus (k1=0.8, \u03b4=1.0, tuned b)",
+      "median_ms": 33.0,
+      "p95_ms": 68.0,
+      "hit@1": 59,
+      "hit@1_pct": 52.2,
+      "hit@5": 70,
+      "hit@5_pct": 61.9,
+      "mrr@5": 0.5559
+    },
+    {
+      "name": "D: BM25F (k1=1.2, \u03b4=0, standard b)",
+      "median_ms": 29.0,
+      "p95_ms": 73.0,
+      "hit@1": 56,
+      "hit@1_pct": 49.6,
+      "hit@5": 71,
+      "hit@5_pct": 62.8,
+      "mrr@5": 0.5426
+    }
+  ]
+}

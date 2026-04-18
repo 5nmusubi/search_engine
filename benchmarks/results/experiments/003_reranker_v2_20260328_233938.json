@@ -1,0 +1,58 @@
+{
+  "experiment": "003_reranker_v2",
+  "timestamp": "20260328_233938",
+  "results": [
+    {
+      "name": "xsmall-v1 (current default)",
+      "model": "hotchpotch/japanese-reranker-cross-encoder-xsmall-v1",
+      "topk": 30,
+      "load_s": 63.4,
+      "median_ms": 3131.0,
+      "p95_ms": 6531.0,
+      "hit@1": 51,
+      "hit@1_pct": 45.1,
+      "hit@5": 74,
+      "hit@5_pct": 65.5,
+      "mrr@5": 0.5286
+    },
+    {
+      "name": "xsmall-v2 (ModernBERT 36M)",
+      "model": "hotchpotch/japanese-reranker-xsmall-v2",
+      "topk": 30,
+      "load_s": 9.3,
+      "median_ms": 3973.0,
+      "p95_ms": 6776.0,
+      "hit@1": 56,
+      "hit@1_pct": 49.6,
+      "hit@5": 79,
+      "hit@5_pct": 69.9,
+      "mrr@5": 0.587
+    },
+    {
+      "name": "tiny-v2 (ModernBERT ~10M)",
+      "model": "hotchpotch/japanese-reranker-tiny-v2",
+      "topk": 30,
+      "load_s": 9.6,
+      "median_ms": 1174.0,
+      "p95_ms": 2255.0,
+      "hit@1": 50,
+      "hit@1_pct": 44.2,
+      "hit@5": 74,
+      "hit@5_pct": 65.5,
+      "mrr@5": 0.5202
+    },
+    {
+      "name": "mmarco (current --precise)",
+      "model": "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1",
+      "topk": 15,
+      "load_s": 23.8,
+      "median_ms": 3415.0,
+      "p95_ms": 8257.0,
+      "hit@1": 54,
+      "hit@1_pct": 47.8,
+      "hit@5": 76,
+      "hit@5_pct": 67.3,
+      "mrr@5": 0.5578
+    }
+  ]
+}

@@ -1,0 +1,1941 @@
+{
+  "version": "v37_llm_fallback",
+  "target": "v37_llm_fallback.py",
+  "mode": "bm25_only",
+  "timestamp": "20260329_021618",
+  "config": {
+    "queries": 113,
+    "corpus": "/root/workspaces/search_engine/test_data",
+    "chunks": 556,
+    "rerank": false,
+    "dense": false,
+    "translate": false,
+    "top_k": 5
+  },
+  "metrics": {
+    "hit@1": 55,
+    "hit@1_pct": 48.7,
+    "hit@3": 67,
+    "hit@3_pct": 59.3,
+    "hit@5": 71,
+    "hit@5_pct": 62.8,
+    "mrr@5": 0.5394
+  },
+  "load_time_s": 5.04,
+  "latency": {
+    "min_ms": 18.5,
+    "median_ms": 35.6,
+    "p95_ms": 96.3,
+    "max_ms": 6786.6,
+    "mean_ms": 101.7,
+    "total_s": 11.5
+  },
+  "details": [
+    {
+      "idx": 1,
+      "query": "サーキットブレーカーのハーフオープン状態",
+      "target": "Half-Open State",
+      "source_doc": "circuit-breaker-resilience-patterns",
+      "direction": "JA→EN",
+      "difficulty": "medium",
+      "rank": 1,
+      "latency_ms": 33.8,
+      "retrieval_ms": 33.5,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "circuit breaker"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 2,
+      "query": "べき等性キーによる安全なリトライ",
+      "target": "Idempotency Key",
+      "source_doc": "circuit-breaker-resilience-patterns",
+      "direction": "JA→EN",
+      "difficulty": "hard",
+      "rank": 2,
+      "latency_ms": 44.9,
+      "retrieval_ms": 44.7,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "Idempotency Key",
+        "idempotency key",
+        "retry"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 3,
+      "query": "デッドレターキューの監視戦略",
+      "target": "DLQ Processing Strategy",
+      "source_doc": "circuit-breaker-resilience-patterns",
+      "direction": "JA→EN",
+      "difficulty": "medium",
+      "rank": null,
+      "latency_ms": 31.2,
+      "retrieval_ms": 31.0,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "dead letter queue",
+        "DLQ",
+        "dlq"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 4,
+      "query": "バルクヘッドパターンのスレッドプール分離",
+      "target": "Bulkhead Pattern",
+      "source_doc": "circuit-breaker-resilience-patterns",
+      "direction": "JA→EN",
+      "difficulty": "medium",
+      "rank": 1,
+      "latency_ms": 31.8,
+      "retrieval_ms": 31.6,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "bulkhead",
+        "thread",
+        "pattern"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 5,
+      "query": "指数バックオフとジッターの計算式",
+      "target": "Decorrelated jitter",
+      "source_doc": "circuit-breaker-resilience-patterns",
+      "direction": "JA→EN",
+      "difficulty": "hard",
+      "rank": 5,
+      "latency_ms": 35.5,
+      "retrieval_ms": 35.3,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "exponential backoff",
+        "Exponential Backoff",
+        "jitter"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 6,
+      "query": "グレースフルシャットダウンのタイムアウト階層",
+      "target": "Timeout Hierarchy",
+      "source_doc": "circuit-breaker-resilience-patterns",
+      "direction": "JA→EN",
+      "difficulty": "medium",
+      "rank": null,
+      "latency_ms": 48.0,
+      "retrieval_ms": 47.7,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "graceful shutdown",
+        "graceful degradation",
+        "timeout"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 7,
+      "query": "レート制限のトークンバケットアルゴリズム",
+      "target": "Token Bucket",
+      "source_doc": "circuit-breaker-resilience-patterns",
+      "direction": "JA→EN",
+      "difficulty": "medium",
+      "rank": 1,
+      "latency_ms": 37.9,
+      "retrieval_ms": 37.7,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "algorithm",
+        "rate limiting",
+        "rate limit",
+        "token"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 8,
+      "query": "Kubernetesのトポロジー分散制約",
+      "target": "Topology Spread",
+      "source_doc": "kubernetes-deployment-strategies",
+      "direction": "JA→EN",
+      "difficulty": "hard",
+      "rank": 3,
+      "latency_ms": 25.8,
+      "retrieval_ms": 25.2,
+      "rerank_ms": 0.0,
+      "pretok_injected": [],
+      "translated": false
+    },
+    {
+      "idx": 9,
+      "query": "PDB（Pod Disruption Budget）の設定",
+      "target": "PodDisruptionBudget",
+      "source_doc": "kubernetes-deployment-strategies",
+      "direction": "JA→EN",
+      "difficulty": "medium",
+      "rank": 1,
+      "latency_ms": 38.5,
+      "retrieval_ms": 38.3,
+      "rerank_ms": 0.0,
+      "pretok_injected": [],
+      "translated": false
+    },
+    {
+      "idx": 10,
+      "query": "PSS（Pod Security Standards）の制限レベル",
+      "target": "Pod Security Standards",
+      "source_doc": "kubernetes-deployment-strategies",
+      "direction": "JA→EN",
+      "difficulty": "hard",
+      "rank": 1,
+      "latency_ms": 45.1,
+      "retrieval_ms": 44.9,
+      "rerank_ms": 0.0,
+      "pretok_injected": [],
+      "translated": false
+    },
+    {
+      "idx": 11,
+      "query": "HPA（Horizontal Pod Autoscaler）の振動防止",
+      "target": "stabilizationWindow",
+      "source_doc": "kubernetes-deployment-strategies",
+      "direction": "JA→EN",
+      "difficulty": "medium",
+      "rank": 3,
+      "latency_ms": 38.6,
+      "retrieval_ms": 38.3,
+      "rerank_ms": 0.0,
+      "pretok_injected": [],
+      "translated": false
+    },
+    {
+      "idx": 12,
+      "query": "Istioを使ったカナリアデプロイの重み設定",
+      "target": "VirtualService",
+      "source_doc": "kubernetes-deployment-strategies",
+      "direction": "JA→EN",
+      "difficulty": "medium",
+      "rank": 3,
+      "latency_ms": 46.6,
+      "retrieval_ms": 46.4,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "canary release",
+        "canary deployment",
+        "canary"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 13,
+      "query": "NetworkPolicyによるPod間通信制限",
+      "target": "NetworkPolicy",
+      "source_doc": "kubernetes-deployment-strategies",
+      "direction": "JA→EN",
+      "difficulty": "medium",
+      "rank": 1,
+      "latency_ms": 47.8,
+      "retrieval_ms": 47.0,
+      "rerank_ms": 0.0,
+      "pretok_injected": [],
+      "translated": false
+    },
+    {
+      "idx": 14,
+      "query": "External Secrets OperatorでのVault連携",
+      "target": "ExternalSecret",
+      "source_doc": "kubernetes-deployment-strategies",
+      "direction": "JA→EN",
+      "difficulty": "hard",
+      "rank": 1,
+      "latency_ms": 26.8,
+      "retrieval_ms": 26.5,
+      "rerank_ms": 0.0,
+      "pretok_injected": [],
+      "translated": false
+    },
+    {
+      "idx": 15,
+      "query": "A2A プロトコルについて",
+      "target": "A2A",
+      "source_doc": "agentic-ai-orchestration-patterns",
+      "direction": "JA→EN",
+      "difficulty": "hard",
+      "rank": 1,
+      "latency_ms": 19.2,
+      "retrieval_ms": 19.0,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "protocol"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 16,
+      "query": "MCPサーバーのツール一覧取得",
+      "target": "tools/list",
+      "source_doc": "agentic-ai-orchestration-patterns",
+      "direction": "JA→EN",
+      "difficulty": "medium",
+      "rank": 3,
+      "latency_ms": 29.5,
+      "retrieval_ms": 29.3,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "server"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 17,
+      "query": "マルチエージェントのディベートパターン",
+      "target": "Multi-Agent Debate",
+      "source_doc": "agentic-ai-orchestration-patterns",
+      "direction": "JA→EN",
+      "difficulty": "medium",
+      "rank": 1,
+      "latency_ms": 33.5,
+      "retrieval_ms": 33.4,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "multi agent",
+        "pattern"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 18,
+      "query": "エージェントのサマリーメモリ圧縮",
+      "target": "Summary Memory",
+      "source_doc": "agentic-ai-orchestration-patterns",
+      "direction": "JA→EN",
+      "difficulty": "hard",
+      "rank": 1,
+      "latency_ms": 28.3,
+      "retrieval_ms": 28.1,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "agent"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 19,
+      "query": "HITL（Human-in-the-Loop）のエスカレーション条件",
+      "target": "HITL",
+      "source_doc": "agentic-ai-orchestration-patterns",
+      "direction": "JA→EN",
+      "difficulty": "medium",
+      "rank": 1,
+      "latency_ms": 28.3,
+      "retrieval_ms": 28.1,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "escalation"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 20,
+      "query": "Cohen's Kappaによるエージェント評価",
+      "target": "Cohen's Kappa",
+      "source_doc": "agentic-ai-orchestration-patterns",
+      "direction": "JA→EN",
+      "difficulty": "hard",
+      "rank": 1,
+      "latency_ms": 22.7,
+      "retrieval_ms": 22.5,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "agent"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 21,
+      "query": "カラムレベルリネージの影響分析",
+      "target": "Column-Level Lineage",
+      "source_doc": "data-governance-lineage-framework",
+      "direction": "JA→EN",
+      "difficulty": "medium",
+      "rank": 1,
+      "latency_ms": 24.9,
+      "retrieval_ms": 24.7,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "lineage"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 22,
+      "query": "KSテスト（コルモゴロフ-スミルノフ）でデータ品質検証",
+      "target": "KS Test",
+      "source_doc": "data-governance-lineage-framework",
+      "direction": "JA→EN",
+      "difficulty": "hard",
+      "rank": 2,
+      "latency_ms": 23.9,
+      "retrieval_ms": 23.7,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "kolmogorov"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 23,
+      "query": "dbtのシンギュラーテスト（カスタムSQL）",
+      "target": "Singular Tests",
+      "source_doc": "data-governance-lineage-framework",
+      "direction": "JA→EN",
+      "difficulty": "medium",
+      "rank": 1,
+      "latency_ms": 28.3,
+      "retrieval_ms": 28.1,
+      "rerank_ms": 0.0,
+      "pretok_injected": [],
+      "translated": false
+    },
+    {
+      "idx": 24,
+      "query": "データ鮮度モニタリングのアラート閾値",
+      "target": "Data Freshness",
+      "source_doc": "data-governance-lineage-framework",
+      "direction": "JA→EN",
+      "difficulty": "medium",
+      "rank": 1,
+      "latency_ms": 37.5,
+      "retrieval_ms": 37.2,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "monitoring",
+        "alert",
+        "alerting"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 25,
+      "query": "スキーマドリフト検出の自動化",
+      "target": "Schema Drift",
+      "source_doc": "data-governance-lineage-framework",
+      "direction": "JA→EN",
+      "difficulty": "medium",
+      "rank": null,
+      "latency_ms": 27.0,
+      "retrieval_ms": 26.8,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "drift detection",
+        "schema"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 26,
+      "query": "インクリメンタルマージ（Upsert）戦略",
+      "target": "incremental_strategy",
+      "source_doc": "data-governance-lineage-framework",
+      "direction": "JA→EN",
+      "difficulty": "medium",
+      "rank": 1,
+      "latency_ms": 26.9,
+      "retrieval_ms": 26.7,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "incremental"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 27,
+      "query": "Terraformのドリフト検出自動化",
+      "target": "drift-detection",
+      "source_doc": "terraform-iac-best-practices",
+      "direction": "JA→EN",
+      "difficulty": "medium",
+      "rank": null,
+      "latency_ms": 26.4,
+      "retrieval_ms": 26.2,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "drift detection"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 28,
+      "query": "GKE Autopilotのリソース設定",
+      "target": "google_container_cluster",
+      "source_doc": "terraform-iac-best-practices",
+      "direction": "JA→EN",
+      "difficulty": "medium",
+      "rank": null,
+      "latency_ms": 28.4,
+      "retrieval_ms": 28.2,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "resource"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 29,
+      "query": "AKSクラスタのCalicoネットワークポリシー",
+      "target": "azurerm_kubernetes_cluster",
+      "source_doc": "terraform-iac-best-practices",
+      "direction": "JA→EN",
+      "difficulty": "medium",
+      "rank": 1,
+      "latency_ms": 48.0,
+      "retrieval_ms": 47.9,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "network policy",
+        "cluster"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 30,
+      "query": "テイルベースサンプリングのメモリ問題",
+      "target": "Tail-Based Sampling",
+      "source_doc": "observability-distributed-tracing",
+      "direction": "JA→EN",
+      "difficulty": "hard",
+      "rank": 1,
+      "latency_ms": 78.8,
+      "retrieval_ms": 76.1,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "Tail-based Sampling",
+        "tail-based sampling"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 31,
+      "query": "OpenTelemetryバゲージでテナントID伝搬",
+      "target": "Baggage Propagation",
+      "source_doc": "observability-distributed-tracing",
+      "direction": "JA→EN",
+      "difficulty": "hard",
+      "rank": 1,
+      "latency_ms": 67.4,
+      "retrieval_ms": 67.3,
+      "rerank_ms": 0.0,
+      "pretok_injected": [],
+      "translated": false
+    },
+    {
+      "idx": 32,
+      "query": "コレクターのmemory_limiter設定",
+      "target": "memory_limiter",
+      "source_doc": "observability-distributed-tracing",
+      "direction": "JA→EN",
+      "difficulty": "medium",
+      "rank": 1,
+      "latency_ms": 35.9,
+      "retrieval_ms": 35.7,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "リミッター",
+        "collector"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 33,
+      "query": "エラーバジェットのバーンレート計算",
+      "target": "Burn Rate",
+      "source_doc": "observability-distributed-tracing",
+      "direction": "JA→EN",
+      "difficulty": "hard",
+      "rank": 4,
+      "latency_ms": 21.6,
+      "retrieval_ms": 21.5,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "error budget"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 34,
+      "query": "照応解決（Anaphora Resolution）の実装",
+      "target": "Anaphora Resolution",
+      "source_doc": "conversational-ai-dialog-systems",
+      "direction": "JA→EN",
+      "difficulty": "hard",
+      "rank": 1,
+      "latency_ms": 22.8,
+      "retrieval_ms": 22.6,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "anaphora resolution",
+        "Anaphora Resolution"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 35,
+      "query": "スロットフィリングのマルチターン対話",
+      "target": "Multi-Turn Slot Filling",
+      "source_doc": "conversational-ai-dialog-systems",
+      "direction": "JA→EN",
+      "difficulty": "medium",
+      "rank": 3,
+      "latency_ms": 34.9,
+      "retrieval_ms": 34.8,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "slot filling"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 36,
+      "query": "CQRS とイベントソーシングの組み合わせ",
+      "target": "CQRS",
+      "source_doc": "event-driven-microservices",
+      "direction": "JA→EN",
+      "difficulty": "medium",
+      "rank": 1,
+      "latency_ms": 18.5,
+      "retrieval_ms": 18.3,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "event sourcing"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 37,
+      "query": "Sagaパターンの補償トランザクション",
+      "target": "Compensating transactions",
+      "source_doc": "event-driven-microservices",
+      "direction": "JA→EN",
+      "difficulty": "medium",
+      "rank": null,
+      "latency_ms": 22.2,
+      "retrieval_ms": 22.1,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "transaction",
+        "pattern"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 38,
+      "query": "CDC（Change Data Capture）のDebezium設定",
+      "target": "Change Data Capture",
+      "source_doc": "event-driven-microservices",
+      "direction": "JA→EN",
+      "difficulty": "medium",
+      "rank": 1,
+      "latency_ms": 23.9,
+      "retrieval_ms": 23.7,
+      "rerank_ms": 0.0,
+      "pretok_injected": [],
+      "translated": false
+    },
+    {
+      "idx": 39,
+      "query": "gRPCのL7ロードバランシング問題",
+      "target": "L7 proxy",
+      "source_doc": "grpc-api-design",
+      "direction": "JA→EN",
+      "difficulty": "hard",
+      "rank": 1,
+      "latency_ms": 29.8,
+      "retrieval_ms": 29.4,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "load balancing"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 40,
+      "query": "SPIFFEワークロードID とSVID証明書",
+      "target": "SPIFFE",
+      "source_doc": "zero-trust-security-architecture",
+      "direction": "JA→EN",
+      "difficulty": "hard",
+      "rank": 1,
+      "latency_ms": 27.7,
+      "retrieval_ms": 27.4,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "workload"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 41,
+      "query": "Cilium L7ポリシーのHTTPメソッド制限",
+      "target": "CiliumNetworkPolicy",
+      "source_doc": "zero-trust-security-architecture",
+      "direction": "JA→EN",
+      "difficulty": "medium",
+      "rank": 1,
+      "latency_ms": 31.5,
+      "retrieval_ms": 31.3,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "method"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 42,
+      "query": "Step Functionsのリトライ設定とバックオフ",
+      "target": "BackoffRate",
+      "source_doc": "aws-serverless-patterns",
+      "direction": "JA→EN",
+      "difficulty": "medium",
+      "rank": null,
+      "latency_ms": 43.0,
+      "retrieval_ms": 42.7,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "retry"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 43,
+      "query": "DynamoDBシングルテーブルデザイン",
+      "target": "Single Table Design",
+      "source_doc": "aws-serverless-patterns",
+      "direction": "JA→EN",
+      "difficulty": "medium",
+      "rank": 1,
+      "latency_ms": 30.0,
+      "retrieval_ms": 29.8,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "table"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 44,
+      "query": "microservices strangler fig migration pattern",
+      "target": "ストラングラーフィグ",
+      "source_doc": "マイクロサービスアーキテクチャ設計",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": null,
+      "latency_ms": 73.0,
+      "retrieval_ms": 72.8,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "マイクロサービス",
+        "マイグレーション",
+        "デザインパターン",
+        "設計パターン",
+        "Saga パターン"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 45,
+      "query": "bounded context ubiquitous language DDD",
+      "target": "バウンデッドコンテキスト",
+      "source_doc": "マイクロサービスアーキテクチャ設計",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": null,
+      "latency_ms": 30.7,
+      "retrieval_ms": 30.6,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "ユビキタス言語",
+        "バウンデッドコンテキスト"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 46,
+      "query": "service mesh sidecar proxy mTLS",
+      "target": "サイドカープロキシ",
+      "source_doc": "マイクロサービスアーキテクチャ設計",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": null,
+      "latency_ms": 39.9,
+      "retrieval_ms": 39.8,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "サービスメッシュ",
+        "サイドカー"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 47,
+      "query": "saga pattern compensation transaction",
+      "target": "補償トランザクション",
+      "source_doc": "マイクロサービスアーキテクチャ設計",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": null,
+      "latency_ms": 29.6,
+      "retrieval_ms": 29.4,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "Saga パターン",
+        "サーガ",
+        "トランザクション"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 48,
+      "query": "golden signals latency traffic errors saturation",
+      "target": "ゴールデンシグナル",
+      "source_doc": "マイクロサービスアーキテクチャ設計",
+      "direction": "EN→JA",
+      "difficulty": "hard",
+      "rank": null,
+      "latency_ms": 29.3,
+      "retrieval_ms": 29.1,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "レイテンシ",
+        "レイテンシー"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 49,
+      "query": "A2A agent card skill discovery",
+      "target": "エージェントカード",
+      "source_doc": "エージェントAIワークフロー設計",
+      "direction": "EN→JA",
+      "difficulty": "hard",
+      "rank": null,
+      "latency_ms": 20.1,
+      "retrieval_ms": 20.0,
+      "rerank_ms": 0.0,
+      "pretok_injected": [],
+      "translated": false
+    },
+    {
+      "idx": 50,
+      "query": "MCP tool invocation retry backoff",
+      "target": "MCPサーバー",
+      "source_doc": "エージェントAIワークフロー設計",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": null,
+      "latency_ms": 36.8,
+      "retrieval_ms": 36.7,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "指数バックオフ",
+        "指数的後退"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 51,
+      "query": "multi-agent debate critic judge refinement",
+      "target": "ディベートパターン",
+      "source_doc": "エージェントAIワークフロー設計",
+      "direction": "EN→JA",
+      "difficulty": "hard",
+      "rank": null,
+      "latency_ms": 20.0,
+      "retrieval_ms": 19.8,
+      "rerank_ms": 0.0,
+      "pretok_injected": [],
+      "translated": false
+    },
+    {
+      "idx": 52,
+      "query": "episodic memory context window compression",
+      "target": "エピソード記憶",
+      "source_doc": "エージェントAIワークフロー設計",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": null,
+      "latency_ms": 29.6,
+      "retrieval_ms": 29.4,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "コンテキストウィンドウ",
+        "圧縮"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 53,
+      "query": "prompt injection defense sanitization",
+      "target": "プロンプトインジェクション",
+      "source_doc": "エージェントAIワークフロー設計",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": null,
+      "latency_ms": 26.7,
+      "retrieval_ms": 26.6,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "プロンプトインジェクション"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 54,
+      "query": "intent classification NLU slot filling",
+      "target": "インテント分類",
+      "source_doc": "会話型AIアーキテクチャ",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": 1,
+      "latency_ms": 21.3,
+      "retrieval_ms": 21.2,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "スロットフィリング",
+        "インテント",
+        "意図"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 55,
+      "query": "anaphora resolution dialog state tracking",
+      "target": "照応解決",
+      "source_doc": "会話型AIアーキテクチャ",
+      "direction": "EN→JA",
+      "difficulty": "hard",
+      "rank": 1,
+      "latency_ms": 25.5,
+      "retrieval_ms": 25.3,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "照応解決",
+        "照応",
+        "ダイアログ",
+        "対話"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 56,
+      "query": "fallback response graceful degradation dialog",
+      "target": "フォールバック応答",
+      "source_doc": "会話型AIアーキテクチャ",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": 1,
+      "latency_ms": 60.1,
+      "retrieval_ms": 59.9,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "グレースフル",
+        "グレースフルシャットダウン",
+        "グレースフルデグラデーション",
+        "フォールバック応答",
+        "ダイアログ"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 57,
+      "query": "dbt singular test custom SQL assertion",
+      "target": "シンギュラーテスト",
+      "source_doc": "データパイプライン品質管理",
+      "direction": "EN→JA",
+      "difficulty": "hard",
+      "rank": null,
+      "latency_ms": 31.2,
+      "retrieval_ms": 31.0,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "アサーション"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 58,
+      "query": "KS test Kolmogorov-Smirnov data quality",
+      "target": "KSテスト",
+      "source_doc": "データパイプライン品質管理",
+      "direction": "EN→JA",
+      "difficulty": "hard",
+      "rank": null,
+      "latency_ms": 30.1,
+      "retrieval_ms": 29.9,
+      "rerank_ms": 0.0,
+      "pretok_injected": [],
+      "translated": false
+    },
+    {
+      "idx": 59,
+      "query": "column-level lineage impact analysis",
+      "target": "カラムレベルリネージ",
+      "source_doc": "データパイプライン品質管理",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": null,
+      "latency_ms": 42.8,
+      "retrieval_ms": 42.7,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "静的解析",
+        "動的解析",
+        "リネージ"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 60,
+      "query": "data freshness staleness monitoring alert",
+      "target": "鮮度",
+      "source_doc": "データパイプライン品質管理",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": null,
+      "latency_ms": 30.6,
+      "retrieval_ms": 30.4,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "鮮度"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 61,
+      "query": "schema drift detection column type change",
+      "target": "スキーマドリフト",
+      "source_doc": "データパイプライン品質管理",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": null,
+      "latency_ms": 37.8,
+      "retrieval_ms": 37.7,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "ドリフト検出",
+        "スキーマ",
+        "スタースキーマ",
+        "スノーフレークスキーマ"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 62,
+      "query": "star schema fact dimension surrogate key",
+      "target": "サロゲートキー",
+      "source_doc": "データパイプライン品質管理",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": null,
+      "latency_ms": 26.5,
+      "retrieval_ms": 26.4,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "サロゲートキー",
+        "スタースキーマ",
+        "ディメンショナルモデリング"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 63,
+      "query": "GKE Autopilot pod-level billing",
+      "target": "Autopilotモード",
+      "source_doc": "クラウドネイティブインフラストラクチャ",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": 1,
+      "latency_ms": 36.2,
+      "retrieval_ms": 35.9,
+      "rerank_ms": 0.0,
+      "pretok_injected": [],
+      "translated": false
+    },
+    {
+      "idx": 64,
+      "query": "Cloud Spanner RPO RTO multi-region",
+      "target": "RPO",
+      "source_doc": "クラウドネイティブインフラストラクチャ",
+      "direction": "EN→JA",
+      "difficulty": "hard",
+      "rank": 1,
+      "latency_ms": 53.1,
+      "retrieval_ms": 52.9,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "マルチリージョン",
+        "リージョン"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 65,
+      "query": "S3 storage classes Glacier Deep Archive",
+      "target": "ストレージクラス",
+      "source_doc": "クラウドネイティブインフラストラクチャ",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": 1,
+      "latency_ms": 33.1,
+      "retrieval_ms": 32.9,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "ストレージ"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 66,
+      "query": "VPC subnet design availability zone",
+      "target": "サブネット設計",
+      "source_doc": "クラウドネイティブインフラストラクチャ",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": 2,
+      "latency_ms": 44.7,
+      "retrieval_ms": 44.6,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "アベイラビリティーゾーン",
+        "デザインパターン",
+        "設計パターン",
+        "ドメイン駆動設計"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 67,
+      "query": "KEDA autoscaling Kafka consumer lag",
+      "target": "KEDA",
+      "source_doc": "クラウドネイティブインフラストラクチャ",
+      "direction": "EN→JA",
+      "difficulty": "hard",
+      "rank": 2,
+      "latency_ms": 48.0,
+      "retrieval_ms": 47.8,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "オートスケーリング",
+        "消費"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 68,
+      "query": "GitOps ArgoCD self-heal sync policy",
+      "target": "ArgoCD",
+      "source_doc": "CI-CDパイプライン自動化",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": 1,
+      "latency_ms": 25.4,
+      "retrieval_ms": 25.2,
+      "rerank_ms": 0.0,
+      "pretok_injected": [],
+      "translated": false
+    },
+    {
+      "idx": 69,
+      "query": "SAST DAST static dynamic security testing",
+      "target": "SAST",
+      "source_doc": "CI-CDパイプライン自動化",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": 2,
+      "latency_ms": 32.8,
+      "retrieval_ms": 32.3,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "セキュリティ",
+        "静的解析",
+        "静的サイト生成"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 70,
+      "query": "chaos engineering fault injection tc netem",
+      "target": "カオスエンジニアリング",
+      "source_doc": "CI-CDパイプライン自動化",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": 1,
+      "latency_ms": 50.9,
+      "retrieval_ms": 50.7,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "カオスエンジニアリング",
+        "インジェクション",
+        "ツール"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 71,
+      "query": "approval gate manual review production deploy",
+      "target": "承認ゲート",
+      "source_doc": "CI-CDパイプライン自動化",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": 1,
+      "latency_ms": 62.1,
+      "retrieval_ms": 62.0,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "承認ゲート",
+        "デプロイメント",
+        "デプロイ",
+        "ブルーグリーン",
+        "コードレビュー"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 72,
+      "query": "tail-based sampling memory consumption",
+      "target": "テイルベースサンプリング",
+      "source_doc": "分散トレーシングとオブザーバビリティ",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": 1,
+      "latency_ms": 51.0,
+      "retrieval_ms": 50.9,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "テイルベースサンプリング",
+        "消費"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 73,
+      "query": "baggage propagation tenant ID context",
+      "target": "バゲージ伝搬",
+      "source_doc": "分散トレーシングとオブザーバビリティ",
+      "direction": "EN→JA",
+      "difficulty": "hard",
+      "rank": 1,
+      "latency_ms": 61.6,
+      "retrieval_ms": 61.4,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "バゲージ伝搬",
+        "コンテキストウィンドウ",
+        "コンテキスト管理",
+        "バウンデッドコンテキスト"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 74,
+      "query": "SLI SLO error budget burn rate calculation",
+      "target": "エラーバジェット",
+      "source_doc": "分散トレーシングとオブザーバビリティ",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": 1,
+      "latency_ms": 42.0,
+      "retrieval_ms": 41.7,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "エラーバジェット"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 75,
+      "query": "resource detection cloud provider metadata",
+      "target": "リソース検出",
+      "source_doc": "分散トレーシングとオブザーバビリティ",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": 1,
+      "latency_ms": 40.7,
+      "retrieval_ms": 40.5,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "リソース検出"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 76,
+      "query": "tumbling window fixed-length aggregation",
+      "target": "タンブリングウィンドウ",
+      "source_doc": "ストリーム処理アーキテクチャ",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": 1,
+      "latency_ms": 27.9,
+      "retrieval_ms": 27.7,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "タンブリングウィンドウ",
+        "ログ集約",
+        "集約"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 77,
+      "query": "hopping window sliding overlap moving average",
+      "target": "ホッピングウィンドウ",
+      "source_doc": "ストリーム処理アーキテクチャ",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": 1,
+      "latency_ms": 38.2,
+      "retrieval_ms": 38.0,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "ホッピングウィンドウ",
+        "オーバーラップ"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 78,
+      "query": "session window activity gap dynamic",
+      "target": "セッションウィンドウ",
+      "source_doc": "ストリーム処理アーキテクチャ",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": 1,
+      "latency_ms": 33.7,
+      "retrieval_ms": 33.5,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "セッションウィンドウ"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 79,
+      "query": "idempotent producer sequence number dedup",
+      "target": "冪等プロデューサー",
+      "source_doc": "ストリーム処理アーキテクチャ",
+      "direction": "EN→JA",
+      "difficulty": "hard",
+      "rank": 1,
+      "latency_ms": 32.3,
+      "retrieval_ms": 32.1,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "冪等プロデューサー"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 80,
+      "query": "exactly-once transactional producer fencing",
+      "target": "トランザクション的プロデューサー",
+      "source_doc": "ストリーム処理アーキテクチャ",
+      "direction": "EN→JA",
+      "difficulty": "hard",
+      "rank": 4,
+      "latency_ms": 28.2,
+      "retrieval_ms": 27.8,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "トランザクション",
+        "フェンシング",
+        "冪等プロデューサー"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 81,
+      "query": "credit-based flow control backpressure Flink",
+      "target": "クレジットベースフロー制御",
+      "source_doc": "ストリーム処理アーキテクチャ",
+      "direction": "EN→JA",
+      "difficulty": "hard",
+      "rank": 1,
+      "latency_ms": 43.2,
+      "retrieval_ms": 43.1,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "ロールベースアクセス制御",
+        "多版型同時実行制御",
+        "制御の逆転",
+        "バックプレッシャー"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 82,
+      "query": "watermark late data allowed lateness",
+      "target": "ウォーターマーク",
+      "source_doc": "ストリーム処理アーキテクチャ",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": 1,
+      "latency_ms": 45.7,
+      "retrieval_ms": 45.4,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "ウォーターマーク"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 83,
+      "query": "zero trust mTLS SPIFFE SVID certificate",
+      "target": "SPIFFE アイデンティティ",
+      "source_doc": "セキュリティアーキテクチャ設計",
+      "direction": "EN→JA",
+      "difficulty": "hard",
+      "rank": null,
+      "latency_ms": 100.2,
+      "retrieval_ms": 100.1,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "ゼロトラスト",
+        "ゼロ信頼"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 84,
+      "query": "JWT verification JWKS public key rotation",
+      "target": "JWT",
+      "source_doc": "セキュリティアーキテクチャ設計",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": null,
+      "latency_ms": 83.5,
+      "retrieval_ms": 83.4,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "ローテーション"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 85,
+      "query": "WAF SQL injection XSS CSRF protection",
+      "target": "WAF",
+      "source_doc": "セキュリティアーキテクチャ設計",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": null,
+      "latency_ms": 61.8,
+      "retrieval_ms": 61.6,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "インジェクション"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 86,
+      "query": "cert-manager automatic certificate renewal",
+      "target": "自動証明書発行",
+      "source_doc": "セキュリティアーキテクチャ設計",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": null,
+      "latency_ms": 96.3,
+      "retrieval_ms": 96.1,
+      "rerank_ms": 0.0,
+      "pretok_injected": [],
+      "translated": false
+    },
+    {
+      "idx": 87,
+      "query": "headless service StatefulSet stable DNS hostname",
+      "target": "ヘッドレスサービス",
+      "source_doc": "セキュリティアーキテクチャ設計",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": null,
+      "latency_ms": 173.6,
+      "retrieval_ms": 173.4,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "ヘッドレス",
+        "サービス"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 88,
+      "query": "Cilium L7 HTTP method path access control",
+      "target": "L7ポリシー",
+      "source_doc": "セキュリティアーキテクチャ設計",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": null,
+      "latency_ms": 159.1,
+      "retrieval_ms": 158.9,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "ロールベースアクセス制御",
+        "多版型同時実行制御",
+        "制御の逆転",
+        "アクセス",
+        "ファクトリ"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 89,
+      "query": "Flagger canary analysis metrics promotion",
+      "target": "カナリアデプロイ",
+      "source_doc": "コンテナオーケストレーション戦略",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": 1,
+      "latency_ms": 103.4,
+      "retrieval_ms": 103.2,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "プロモーション",
+        "静的解析",
+        "動的解析",
+        "メトリクス",
+        "カナリアリリース"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 90,
+      "query": "Helm drift detection Flux auto-remediation",
+      "target": "ドリフト検出",
+      "source_doc": "コンテナオーケストレーション戦略",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": 1,
+      "latency_ms": 35.6,
+      "retrieval_ms": 35.5,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "ドリフト検出",
+        "メディエーター"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 91,
+      "query": "NodeLocalDNSCache CoreDNS latency reduction",
+      "target": "NodeLocalDNSCache",
+      "source_doc": "コンテナオーケストレーション戦略",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": 1,
+      "latency_ms": 53.8,
+      "retrieval_ms": 53.6,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "レイテンシ",
+        "レイテンシー"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 92,
+      "query": "topology spread constraints zone distribution",
+      "target": "トポロジー分散制約",
+      "source_doc": "コンテナオーケストレーション戦略",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": 3,
+      "latency_ms": 59.1,
+      "retrieval_ms": 58.9,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "分布"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 93,
+      "query": "exponential backoff decorrelated jitter retry",
+      "target": "指数バックオフ",
+      "source_doc": "リトライハンドラー",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": 4,
+      "latency_ms": 43.6,
+      "retrieval_ms": 43.5,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "指数バックオフ",
+        "指数的後退"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 94,
+      "query": "dead letter queue DLQ failed message processing",
+      "target": "デッドレターキュー",
+      "source_doc": "リトライハンドラー",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": 1,
+      "latency_ms": 34.4,
+      "retrieval_ms": 34.3,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "デッドレターキュー",
+        "プロセス",
+        "超並列処理",
+        "メッセージキュー"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 95,
+      "query": "idempotency key duplicate execution prevention",
+      "target": "べき等性キー",
+      "source_doc": "リトライハンドラー",
+      "direction": "EN→JA",
+      "difficulty": "hard",
+      "rank": 2,
+      "latency_ms": 49.7,
+      "retrieval_ms": 49.4,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "べき等キー",
+        "冪等性",
+        "べき等性",
+        "重複"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 96,
+      "query": "graceful degradation fallback cache default",
+      "target": "グレースフルデグラデーション",
+      "source_doc": "リトライハンドラー",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": 1,
+      "latency_ms": 51.2,
+      "retrieval_ms": 51.0,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "グレースフル",
+        "グレースフルシャットダウン",
+        "グレースフルデグラデーション",
+        "フォールバック",
+        "フォールバック応答"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 97,
+      "query": "load balancer consistent hashing least connections",
+      "target": "一致ハッシュ",
+      "source_doc": "ロードバランサー",
+      "direction": "EN→JA",
+      "difficulty": "hard",
+      "rank": null,
+      "latency_ms": 47.0,
+      "retrieval_ms": 46.9,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "ロードバランサー",
+        "負荷分散",
+        "オープンIDコネクト",
+        "整合性",
+        "結果整合性"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 98,
+      "query": "round robin weighted backend health check",
+      "target": "ラウンドロビン",
+      "source_doc": "ロードバランサー",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": null,
+      "latency_ms": 26.2,
+      "retrieval_ms": 26.0,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "ヘルスチェック"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 99,
+      "query": "JWT RBAC role-based access control middleware",
+      "target": "RBACポリシー",
+      "source_doc": "認証ミドルウェア",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": null,
+      "latency_ms": 22.6,
+      "retrieval_ms": 22.4,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "ミドルウェア",
+        "ロールベースアクセス制御",
+        "多版型同時実行制御",
+        "制御の逆転",
+        "アクセス"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 100,
+      "query": "rate limiting token bucket algorithm",
+      "target": "トークンバケット",
+      "source_doc": "認証ミドルウェア",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": null,
+      "latency_ms": 19.9,
+      "retrieval_ms": 19.8,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "レート制限",
+        "レートリミット",
+        "アルゴリズム"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 101,
+      "query": "Istio VirtualService canary traffic splitting",
+      "target": "カナリアデプロイメント",
+      "source_doc": "k8s-サービスメッシュ",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": null,
+      "latency_ms": 49.1,
+      "retrieval_ms": 49.0,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "カナリアリリース",
+        "カナリアデプロイ",
+        "カナリア"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 102,
+      "query": "circuit breaker outlier detection ejection",
+      "target": "サーキットブレーカー",
+      "source_doc": "k8s-サービスメッシュ",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": null,
+      "latency_ms": 48.8,
+      "retrieval_ms": 48.4,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "サーキットブレーカー",
+        "遮断器",
+        "ドリフト検出",
+        "リソース検出"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 103,
+      "query": "fault injection chaos testing delay abort",
+      "target": "フォールトインジェクション",
+      "source_doc": "k8s-サービスメッシュ",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": null,
+      "latency_ms": 52.4,
+      "retrieval_ms": 52.2,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "インジェクション"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 104,
+      "query": "mTLS strict peer authentication mesh",
+      "target": "mTLS",
+      "source_doc": "k8s-サービスメッシュ",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": 1,
+      "latency_ms": 27.0,
+      "retrieval_ms": 26.9,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "オーセンティケーション",
+        "認証"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 105,
+      "query": "GKE Cloud Run Spanner multi-region",
+      "target": "Cloud Spanner",
+      "source_doc": "クラウド設定",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": 1,
+      "latency_ms": 36.9,
+      "retrieval_ms": 36.7,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "マルチリージョン",
+        "リージョン"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 106,
+      "query": "SLO error budget burn rate alert threshold",
+      "target": "エラーバジェット",
+      "source_doc": "クラウド設定",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": 1,
+      "latency_ms": 37.8,
+      "retrieval_ms": 37.6,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "エラーバジェット",
+        "閾値",
+        "敷居"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 107,
+      "query": "liveness readiness startup probe Kubernetes",
+      "target": "ヘルスチェック",
+      "source_doc": "ヘルスチェックサービス",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": 1,
+      "latency_ms": 46.4,
+      "retrieval_ms": 46.2,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "スタートアッププローブ"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 108,
+      "query": "graceful shutdown traffic drain pod",
+      "target": "グレースフルシャットダウン",
+      "source_doc": "ヘルスチェックサービス",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": null,
+      "latency_ms": 43.2,
+      "retrieval_ms": 43.0,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "グレースフルシャットダウン",
+        "グレースフルデグラデーション",
+        "グレースフル"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 109,
+      "query": "Prometheus metrics counter gauge histogram export",
+      "target": "メトリクスコレクター",
+      "source_doc": "ヘルスチェックサービス",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": null,
+      "latency_ms": 35.4,
+      "retrieval_ms": 35.2,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "メトリクス"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 110,
+      "query": "Raft consensus leader election quorum",
+      "target": "Raft",
+      "source_doc": "consensus_raft",
+      "direction": "EN→JA",
+      "difficulty": "easy",
+      "rank": null,
+      "latency_ms": 6786.6,
+      "retrieval_ms": 6786.4,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "コンセンサス",
+        "クォーラム"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 111,
+      "query": "agent orchestrator worker task decomposition",
+      "target": "オーケストレーター",
+      "source_doc": "エージェント処理",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": null,
+      "latency_ms": 28.8,
+      "retrieval_ms": 28.6,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "タスク分解",
+        "オーケストレーター"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 112,
+      "query": "episodic memory summary compression context",
+      "target": "エピソード記憶",
+      "source_doc": "エージェント処理",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": null,
+      "latency_ms": 62.6,
+      "retrieval_ms": 62.4,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "圧縮",
+        "コンテキストウィンドウ",
+        "コンテキスト管理",
+        "バウンデッドコンテキスト"
+      ],
+      "translated": false
+    },
+    {
+      "idx": 113,
+      "query": "guardrails prompt injection detection safety",
+      "target": "ガードレール",
+      "source_doc": "エージェント処理",
+      "direction": "EN→JA",
+      "difficulty": "medium",
+      "rank": null,
+      "latency_ms": 89.9,
+      "retrieval_ms": 89.8,
+      "rerank_ms": 0.0,
+      "pretok_injected": [
+        "プロンプトインジェクション",
+        "ガードレール",
+        "ドリフト検出",
+        "リソース検出"
+      ],
+      "translated": false
+    }
+  ]
+}

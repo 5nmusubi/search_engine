@@ -1,0 +1,17 @@
+[
+	{
+		"prompt": "TODO: a prompt that SHOULD trigger rules-guardian",
+		"should_trigger": true,
+		"reason": "Tests direct invocation \u2014 user explicitly names the task"
+	},
+	{
+		"prompt": "TODO: different phrasing that SHOULD trigger rules-guardian",
+		"should_trigger": true,
+		"reason": "Tests implicit invocation \u2014 user describes intent without naming the skill"
+	},
+	{
+		"prompt": "TODO: a prompt that should NOT trigger this skill",
+		"should_trigger": false,
+		"reason": "Near-miss \u2014 shares keywords but needs a different skill"
+	}
+]

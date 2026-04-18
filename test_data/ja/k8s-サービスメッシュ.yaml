@@ -1,0 +1,126 @@
+# サービスメッシュ設定 — Istio VirtualService と DestinationRule
+# カナリアリリース、フォールトインジェクション # fault injection chaos testing delay abort、mTLS設定を含む
+
+# カナリアデプロイメント # Istio VirtualService canary traffic splitting — トラフィック分割
+apiVersion: networking.istio.io/v1beta1
+kind: VirtualService
+metadata:
+  name: web-canary
+  namespace: production
+spec:
+  hosts:
+  - web.example.com
+  http:
+  - match:
+    - headers:
+        x-canary:
+          exact: "true"
+    route:
+    - destination:
+        host: web-canary
+        port:
+          number: 8080
+  - route:
+    - destination:
+        host: web-stable
+        port:
+          number: 8080
+      weight: 90
+    - destination:
+        host: web-canary
+        port:
+          number: 8080
+      weight: 10
+    # リトライ設定
+    retries:
+      attempts: 3
+      perTryTimeout: 2s
+      retryOn: "5xx,reset,connect-failure"
+    # タイムアウト設定
+    timeout: 30s
+---
+# サーキットブレーカー # circuit breaker out-lier ejection — 障害時の遮断設定
+apiVersion: networking.istio.io/v1beta1
+kind: DestinationRule
+metadata:
+  name: web-circuit-breaker
+  namespace: production
+spec:
+  host: web-stable
+  trafficPolicy:
+    connectionPool:
+      tcp:
+        maxConnections: 100
+      http:
+        h2UpgradePolicy: UPGRADE
+        http1MaxPendingRequests: 50
+        http2MaxRequests: 100
+    outlierDetection:
+      # サーキットブレーカーの設定
+      consecutive5xxErrors: 5
+      interval: 30s
+      baseEjectionTime: 30s
+      maxEjectionPercent: 50
+    tls:
+      mode: ISTIO_MUTUAL  # mTLS（相互TLS）
+---
+# フォールトインジェクション — カオスエンジニアリング用
+apiVersion: networking.istio.io/v1beta1
+kind: VirtualService
+metadata:
+  name: web-fault-injection
+  namespace: staging
+spec:
+  hosts:
+  - web.staging.internal
+  http:
+  - fault:
+      delay:
+        percentage:
+          value: 10   # 10%のリクエストに遅延を注入
+        fixedDelay: 5s
+      abort:
+        percentage:
+          value: 5    # 5%のリクエストを500エラーで返す
+        httpStatus: 500
+    route:
+    - destination:
+        host: web-stable
+---
+# Peer認証 — mTLS（相互TLS）の強制
+apiVersion: security.istio.io/v1beta1
+kind: PeerAuthentication
+metadata:
+  name: default
+  namespace: production
+spec:
+  mtls:
+    mode: STRICT  # 全てのサービス間通信でmTLSを強制
+---
+# 認可ポリシー — サービス間のアクセス制御
+apiVersion: security.istio.io/v1beta1
+kind: AuthorizationPolicy
+metadata:
+  name: api-access-policy
+  namespace: production
+spec:
+  selector:
+    matchLabels:
+      app: api-server
+  rules:
+  - from:
+    - source:
+        principals:
+        - "cluster.local/ns/production/sa/frontend-sa"
+    to:
+    - operation:
+        methods: ["GET"]
+        paths: ["/api/v1/products/*"]
+  - from:
+    - source:
+        principals:
+        - "cluster.local/ns/production/sa/order-sa"
+    to:
+    - operation:
+        methods: ["GET", "POST"]
+        paths: ["/api/v1/orders/*"]
